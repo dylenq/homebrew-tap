@@ -2,8 +2,7 @@ cask "eq" do
   version "0.6.0"
   sha256 "f4075c9722ad0d5c806c2c2887c4e60143fd69d2b73f73528e77f794a5b2369d"
 
-  url "https://github.com/dylenq/macos-parametric-eq/releases/download/v#{version}/EQ.zip",
-      verified: "github.com/dylenq/macos-parametric-eq/"
+  url "https://github.com/dylenq/macos-parametric-eq/releases/download/v#{version}/EQ.zip"
   name "EQ"
   desc "System-wide parametric equalizer"
   homepage "https://dylenq.github.io/macos-parametric-eq/"
