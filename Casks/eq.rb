@@ -1,6 +1,6 @@
 cask "eq" do
-  version "0.7.3"
-  sha256 "f4d32c9d294e2368fe639c649e94ed3abcd62f0b6f39c8799102d05e8287a3f5"
+  version "0.8.0"
+  sha256 "b4f74fdcb429880926626c2c7e761a3f074270554bf88d9a791f5ad87b194186"
 
   url "https://github.com/dylenq/macos-parametric-eq/releases/download/v#{version}/EQ.zip"
   name "EQ"
